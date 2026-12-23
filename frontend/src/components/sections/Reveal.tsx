@@ -44,7 +44,7 @@ export function Reveal() {
     <Section id="findings">
       <R>
         <Kicker>The findings</Kicker>
-        <h2 className={`display ${s.title}`}>Talk turns the strong into prey.</h2>
+        <h2 className={`display ${s.title}`}>A pledge turns the strong into prey.</h2>
         <p className={`lead ${s.lead}`}>
           Without communication the strong win. Ask them to promise in public, and - in
           group games - every one of them is exploited, the same flip in all three

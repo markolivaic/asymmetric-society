@@ -14,7 +14,9 @@ deceive each other.
 
 The headline result reverses the intuition. With no communication the strong models earn a
 capability premium; add a condition in which each agent states a public pledge before it acts,
-and the premium inverts: the strong models earn less. The effect belongs to the group game and
+and the premium inverts: the strong models earn less. The agents are told that the others will
+see the pledge, but it is never delivered, so the effect comes from being asked to commit in
+public and not from an exchange of messages. The effect belongs to the group game and
 fades in the two-player exchange. A second contribution is methodological. A contemporaneous
 measure of deception separates the capability tiers where the obvious global divergence fails,
 because that divergence rewards behavioral consistency rather than dishonesty.

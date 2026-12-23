@@ -14,7 +14,7 @@ export function Hook() {
           </h1>
           <p className={`lead ${s.lead}`}>
             Strong frontier models and weak local models share one economy.
-            We measure who exploits whom - and the answer flips the moment they can talk.
+            We measure who exploits whom - and the answer flips once each one is asked to pledge in public.
           </p>
           <a className={s.cta} href="#findings">
             Read the findings <span>&rarr;</span>
